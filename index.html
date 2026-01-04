@@ -1,0 +1,103 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1" />
+<title>Магазин вайпов</title>
+<link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+<header>
+  <h1>Доставка вэйпов в Город Набережных, ЖК Берег, Солнечная система и Подрезково за 1 час</h1>
+</header>
+<main>
+  <!-- Каталог товаров -->
+  <div class="catalog" id="catalog">
+    <div class="product-card" tabindex="0" data-name="HQD Cuvie 300 затяжек" data-price="1500">
+      <div class="product-image">
+        <img src="./1.png" alt="HQD Cuvie 300 затяжек" />
+      </div>
+      <div class="product-title">HQD Cuvie 300 затяжек</div>
+      <div class="product-price">1500 ₽</div>
+      <div class="product-description">компактная и легкая модель с емкостью аккумулятора 280 mAh и 2% солевого никотина. Имеет большой выбор вкусов: фруктовые (манго, апельсин, дыня, клубника), десерты, мятные, энергетические и табачные.</div>
+      <button class="buy-button">Купить</button>
+    </div>
+    <div class="product-card" tabindex="0" data-name="HQD Cuvie Plus" data-price="2000">
+      <div class="product-image">
+        <img src="./2.webp" alt="HQD Cuvie Plus" />
+      </div>
+      <div class="product-title">HQD Cuvie Plus</div>
+      <div class="product-price">2000 ₽</div>
+      <div class="product-description">более мощная версия с аккумулятором 950 мАч и большим объемом жидкости 5 мл. Популярные вкусы: манго, ананас, яблоко, черника.</div>
+      <button class="buy-button">Купить</button>
+    </div>
+    <div class="product-card" tabindex="0" data-name="HQD Cuvie Plus" data-price="2000">
+      <div class="product-image">
+        <img src="./2.webp" alt="HQD Cuvie Plus" />
+      </div>
+      <div class="product-title">HQD Cuvie Plus</div>
+      <div class="product-price">2000 ₽</div>
+      <div class="product-description">более мощная версия с аккумулятором 950 мАч и большим объемом жидкости 5 мл. Популярные вкусы: манго, ананас, яблоко, черника.</div>
+      <button class="buy-button">Купить</button>
+    </div>
+    <div class="product-card" tabindex="0" data-name="HQD Cuvie Plus" data-price="2000">
+      <div class="product-image">
+        <img src="2.webp" alt="HQD Cuvie Plus" />
+      </div>
+      <div class="product-title">HQD Cuvie Plus</div>
+      <div class="product-price">2000 ₽</div>
+      <div class="product-description">более мощная версия с аккумулятором 950 мАч и большим объемом жидкости 5 мл. Популярные вкусы: манго, ананас, яблоко, черника.</div>
+      <button class="buy-button">Купить</button>
+    </div>
+    <div class="product-card" tabindex="0" data-name="HQD Cuvie Plus" data-price="2000">
+      <div class="product-image">
+        <img src="2.webp" alt="HQD Cuvie Plus" />
+      </div>
+      <div class="product-title">HQD Cuvie Plus</div>
+      <div class="product-price">2000 ₽</div>
+      <div class="product-description">более мощная версия с аккумулятором 950 мАч и большим объемом жидкости 5 мл. Популярные вкусы: манго, ананас, яблоко, черника.</div>
+      <button class="buy-button">Купить</button>
+    </div>
+    <div class="product-card" tabindex="0" data-name="HQD Cuvie Plus" data-price="2000">
+      <div class="product-image">
+        <img src="2.webp" alt="HQD Cuvie Plus" />
+      </div>
+      <div class="product-title">HQD Cuvie Plus</div>
+      <div class="product-price">2000 ₽</div>
+      <div class="product-description">более мощная версия с аккумулятором 950 мАч и большим объемом жидкости 5 мл. Популярные вкусы: манго, ананас, яблоко, черника.</div>
+      <button class="buy-button">Купить</button>
+    </div>
+  </div>
+
+  <!-- Форма заказа -->
+  <div class="order-form" id="orderFormContainer" style="display:none;">
+    <h2>Оформление заказа</h2>
+    <form id="orderForm" onsubmit="return false;">
+      <div class="form-group">
+        <label for="productName">Товар</label>
+        <input type="text" id="productName" name="productName" readonly />
+      </div>
+      <div class="form-group">
+        <label for="quantity">Количество</label>
+        <input type="number" id="quantity" name="quantity" value="1" min="1" required />
+      </div>
+      <div class="form-group">
+        <label for="name">Ваше имя</label>
+        <input type="text" id="name" name="name" required />
+      </div>
+      <div class="form-group">
+        <label for="phone">Телефон</label>
+        <input type="tel" id="phone" name="phone" required />
+      </div>
+      <div class="form-group">
+        <label for="address">Адрес доставки</label>
+        <textarea id="address" name="address" rows="3" required></textarea>
+      </div>
+      <button type="submit" id="submitOrderBtn">Отправить заказ</button>
+    </form>
+    <div id="orderResult"></div>
+  </div>
+</main>
+<script src="script.js"></script>
+</body>
+</html>
